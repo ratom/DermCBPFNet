@@ -1,0 +1,15 @@
+# Install a PyTorch build appropriate for your CUDA/CPU environment first:
+# https://pytorch.org/get-started/locally/
+
+transformers<5
+timm
+huggingface_hub
+accelerate
+safetensors
+scikit-learn
+matplotlib
+seaborn
+fvcore
+pandas
+numpy
+Pillow
